@@ -67,7 +67,7 @@ public class ClienteRestController {
 		return respEn;
 	}
 
-	@PostMapping("/clientes") // el request body indica qeu el objeto viaja en el cuerpo del request.
+	@PostMapping("/clientes") // JPS el request body indica qeu el objeto viaja en el cuerpo del request.
 	// @ResponseStatus(HttpStatus.CREATED) aqui es cuando es por default
 	public ResponseEntity<?> create(@RequestBody Cliente cliente) {
 		Cliente clienteNew = null;
